@@ -10,16 +10,8 @@
 <ul>
 <li>
 <p>작성 방법 (Command)</p>
-<p><img src="https://prod-files-secure.s3.us-west-2.amazonaws.com/e8f11927-b70c-4524-9227-a3efac08e7aa/b45edb6f-74b1-4e6e-861b-f2e9fcbed55e/image.png" alt="image.png"></p>
 <pre><code class="language-bash">git commit -m &quot;Type: Subject&quot; -m &quot;Body&quot; -m &quot;Footer&quot;
-</code></pre>
-<pre><code class="language-bash">git commit -m &quot;Type: Subject
-
-Body
-
-Footer
-&quot;
-</code></pre>
+</code>
 </li>
 </ul>
 <h2>2. Commit Type (Subject)</h2>
