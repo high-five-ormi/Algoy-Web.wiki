@@ -7,13 +7,8 @@
 <pre><code>각 파트는 빈 줄을 두어 구분한다.
 제목은 필수이고, 나머지는 선택사항
 </code></pre>
-<ul>
-<li>
 <p>작성 방법 (Command)</p>
-<pre><code class="language-bash">git commit -m &quot;Type: Subject&quot; -m &quot;Body&quot; -m &quot;Footer&quot;
-</code>
-</li>
-</ul>
+<pre><code class="language-bash">git commit -m &quot;Type: Subject&quot; -m &quot;Body&quot; -m &quot;Footer&quot;</code>
 <h2>2. Commit Type (Subject)</h2>
 <h3>커밋의 타입 구성</h3>
 <p><code>태그: 제목</code>으로 : 뒤에만 공백을 넣는다.</p>
