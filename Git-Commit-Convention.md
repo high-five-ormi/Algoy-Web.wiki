@@ -8,7 +8,8 @@
 제목은 필수이고, 나머지는 선택사항
 </code></pre>
 <p>작성 방법 (Command)</p>
-<pre><code class="language-bash">git commit -m &quot;Type: Subject&quot; -m &quot;Body&quot; -m &quot;Footer&quot;</code>
+<pre><code class="language-bash">git commit -m &quot;Type: Subject&quot;
+</code></pre>
 <h2>2. Commit Type (Subject)</h2>
 <h3>커밋의 타입 구성</h3>
 <p><code>태그: 제목</code>으로 : 뒤에만 공백을 넣는다.</p>
@@ -31,7 +32,6 @@ Remove | 파일을 삭제하는 작업만 수행한 경우
 Backup | 백업하는 경우
 Init | 프로젝트 초기화
 WIP | 진행 중인 작업
-
 
 <pre><code>Feat: login
 Docs: Update README.md
@@ -68,6 +68,6 @@ Docs: Update README.md
     - `Fixes: #45`
     - `Closes #13, #24`
 </code></pre>
-<!-- notionvc: dc1e81b7-d2f5-47e2-b2f2-5ce9d37073f1 --><!--EndFragment-->
+<!-- notionvc: e3f2b511-24b8-4efb-9ee5-38d462fdfd4c --><!--EndFragment-->
 </body>
 </html>
